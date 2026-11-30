@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
 todayDate = date.today().strftime("%Y-%m-%d") # today's date
+exact_TS = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 
 def satcon():
     global totalDCPower
@@ -51,6 +52,16 @@ def satcon():
     plt.ylabel("Array AC output (kW)")
     plt.xticks(range(0, 25, 2))
     plt.yticks(range(0, 95, 5))
+
+    plt.figtext(
+        0.99, 0.01,
+        f"Generated: {exact_TS}",
+        ha="right",
+        va="bottom",
+        fontsize=8,
+        color="gray"
+    )
+
     plt.savefig("solar_plot.png", dpi=300, bbox_inches="tight", transparent = True)
     plt.show()
 
