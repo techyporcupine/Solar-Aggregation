@@ -5,10 +5,14 @@ on:
     branches: [ "main" ]
   workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/10 * * * *' # runs every 10 mins
+
+permissions:
+  contents: write # allow it to write data back to repo
+
 jobs:
   run-script:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latest # just run on ubuntu
 
     steps:
       - name: Checkout repository
@@ -20,9 +24,16 @@ jobs:
           python-version: '3.14'
 
       - name: Install dependencies
-        run: |
+        run: | # install requirements
           python -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi 
       
       - name: Execute Python script
-        run: python solar.py
+        run: python solar.py # run the script!
+
+      - name: Commit and push image
+        run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add solar_plot.png
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update Hartzler Plot [skip ci]" && git push)
