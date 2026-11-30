@@ -58,7 +58,7 @@ def satcon():
         f"Generated: {exact_TS}",
         ha="right",
         va="bottom",
-        fontsize=8,
+        fontsize=6,
         color="gray"
     )
 
