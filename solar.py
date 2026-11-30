@@ -46,7 +46,7 @@ def satcon():
 
     hours = [i * 5 / 60 for i in range(len(satconInverterACOutputClean))]
 
-    plt.plot(hours, satconInverterACOutputClean)
+    plt.plot(hours, satconInverterACOutputClean, color='#0056B8') # use EMU colors
     plt.xlabel("Hour of day")
     plt.ylabel("Array AC output (kW)")
     plt.xticks(range(0, 25, 2))
