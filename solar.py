@@ -49,8 +49,9 @@ def satcon():
     plt.plot(hours, satconInverterACOutputClean)
     plt.xlabel("Hour of day")
     plt.ylabel("Array AC output (kW)")
-    plt.xticks(range(0, 25, 1))
-    plt.yticks(range(0, 105, 5))
+    plt.xticks(range(0, 25, 2))
+    plt.yticks(range(0, 95, 5))
+    plt.savefig("solar_plot.png", dpi=300, bbox_inches="tight", transparent = True)
     plt.show()
 
     #print("----Sadie Hartzler Library Solar----")
