@@ -12,8 +12,7 @@ This repository holds the main parts of a system to pull data from the 100kW Sat
 
 ## Requirements:
 
-- Install `requests`
-
+- Install anything in requirements.txt
 
 # Original Objective: A Magical Program to Aggregate Solar Data at EMU
 
