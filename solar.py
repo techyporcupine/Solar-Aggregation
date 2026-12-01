@@ -57,6 +57,7 @@ def satcon():
 
     ax2.bar([0],[satconCurrentACkW],color='#0056B8',width=0.5)
     ax2.set_yticks(range(0, 95, 5))
+    ax1.set_ylabel("kW")
     ax2.set_xticks([0])
     ax2.set_xlim(-0.4, 0.4)
     ax2.set_xticklabels(["Current Production"])
