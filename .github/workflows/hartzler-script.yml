@@ -5,7 +5,7 @@ on:
     - cron: '2,12,22,32,42,52 * * * *' # runs every 10 mins
   push:
     branches: [ "main" ]
-  workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
 
 permissions:
   contents: write # allow it to write data back to repo
