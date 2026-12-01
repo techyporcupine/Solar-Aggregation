@@ -7,7 +7,7 @@ function slideTest() {
   const images = slide.getImages(); // image array
 
   Logger.log("Images found: " + images.length);
-  const newImageURL = 'TODO:FULL_URL_OF_IMAGE_HERE' // image to replace with
+  const newImageURL = 'https://raw.githubusercontent.com/techyporcupine/Solar-Aggregation/refs/heads/main/solar_plot.png' // image to replace with
   images.forEach(image => {
     // see which image has "REPLACE" in alt text title
     if (image.getTitle() === 'REPLACE') {

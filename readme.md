@@ -1,4 +1,22 @@
-# A Magical Program to Aggregate Solar Data at EMU
+# A Magical Program to display solar production data
+
+This repository holds the main parts of a system to pull data from the 100kW Satcon Inverter at Eastern Mennonite University and generate nice graphs that can be put into a Google Slide presentation.
+
+## How it works:
+
+`solar.py` is a Python script that pulls timeseries data from the Satcon inverter and creates a nice customizable chart with its data, exported to `solar_plot.png`
+
+`.github/workflows/hartzler-script.yml` is a GitHub action that runs every 10 minutes and updates the solar_plot.png in this repository. 
+
+`appsscript-template.js` is a template for Google Apps Script that takes the PNG from this repository and can push it to a Google Slide of your choice.
+
+## Requirements:
+
+- Install `pandas`
+- Install `requests`
+
+
+# Original Objective: A Magical Program to Aggregate Solar Data at EMU
 
 Pulls data from the Satcon 100kW inverter at Sadie-Hartzler Library using POST requests to the API I found while monitoring network requests. This gets the same data visible in the public graphs, down to 5 minutes.
 
@@ -6,8 +24,8 @@ The two installs on Roselawn and University Commons (UC) do not have an API, so 
 
 ## Requirements
 
-- Install pandas
-- Install requests
+- Install `pandas`
+- Install `requests`
 
 ## Future hopes
 
