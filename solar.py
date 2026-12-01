@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
 todayDate = date.today().strftime("%Y-%m-%d") # today's date
-exact_TS = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+exact_TS = datetime.now().strftime("%Y-%m-%d %H:%M")
 
 def satcon():
     global totalDCPower
@@ -55,7 +55,7 @@ def satcon():
 
     plt.figtext(
         0.99, 0.01,
-        f"Generated: {exact_TS}",
+        f"As of: {exact_TS}",
         ha="right",
         va="bottom",
         fontsize=6,
