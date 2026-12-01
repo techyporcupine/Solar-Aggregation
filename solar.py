@@ -47,7 +47,7 @@ def satcon():
 
     hours = [i * 5 / 60 for i in range(len(satconInverterACOutputClean))]
 
-    fig, (ax1, ax2) = plt.subplots(1,2,figsize=(10,5),gridspec_kw={'width_ratios': [5, 1], 'wspace': 0.5})
+    fig, (ax1, ax2) = plt.subplots(1,2,figsize=(10,5),gridspec_kw={'width_ratios': [5, 1], 'wspace': 0.4})
 
     ax1.plot(hours, satconInverterACOutputClean, color='#0056B8') # use EMU colors
     ax1.set_xlabel("Hour of day")
