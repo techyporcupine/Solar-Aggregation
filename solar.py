@@ -47,13 +47,21 @@ def satcon():
 
     hours = [i * 5 / 60 for i in range(len(satconInverterACOutputClean))]
 
-    plt.plot(hours, satconInverterACOutputClean, color='#0056B8') # use EMU colors
-    plt.xlabel("Hour of day")
-    plt.ylabel("Array AC output (kW)")
-    plt.xticks(range(0, 25, 2))
-    plt.yticks(range(0, 95, 5))
+    fig, (ax1, ax2) = plt.subplots(1,2,figsize=(10,5),gridspec_kw={'width_ratios': [5, 1], 'wspace': 0.5})
 
-    plt.figtext(
+    ax1.plot(hours, satconInverterACOutputClean, color='#0056B8') # use EMU colors
+    ax1.set_xlabel("Hour of day")
+    ax1.set_ylabel("Array AC output (kW)")
+    ax1.set_xticks(range(0, 25, 2))
+    ax1.set_yticks(range(0, 95, 5))
+
+    ax2.bar([0],[satconCurrentACkW],color='#0056B8',width=0.5)
+    ax2.set_yticks(range(0, 95, 5))
+    ax2.set_xticks([0])
+    ax2.set_xlim(-0.4, 0.4)
+    ax2.set_xticklabels(["Current Production"])
+    
+    fig.text(
         0.91, 0.01,
         f"As of: {exact_TS}",
         ha="right",
