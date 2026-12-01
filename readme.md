@@ -1,4 +1,4 @@
-# A Magical Program to display solar production data
+# A magical program to display solar production data
 
 This repository holds the main parts of a system to pull data from the 100kW Satcon Inverter at Eastern Mennonite University and generate nice graphs that can be put into a Google Slide presentation.
 
