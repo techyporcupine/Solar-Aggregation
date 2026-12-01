@@ -1,8 +1,8 @@
 name: Hartzler Data Polling
 
 on:
-  schedule:
-    - cron: '2,12,22,32,42,52 * * * *' # runs every 10 mins
+  #schedule: # Has been replaced by an API request in AppsScript
+  #  - cron: '2,12,22,32,42,52 * * * *' # runs every 10 mins
   push:
     branches: [ "main" ]
   workflow_dispatch:
