@@ -10,6 +10,9 @@ on:
 permissions:
   contents: write # allow it to write data back to repo
 
+env:
+  TZ: 'America/New_York'
+
 jobs:
   run-script:
     runs-on: ubuntu-latest # just run on ubuntu

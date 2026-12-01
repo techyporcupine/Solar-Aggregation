@@ -33,7 +33,6 @@ def satcon():
         return
 
 
-    print(response.json())
     satconInverterACData = response.json()['series'][1] # select the first list under 'series'
     satconInverterACOutput = satconInverterACData['dataBinned']
     satconInverterACOutputClean = [x for x in satconInverterACData['dataBinned'] if x is not None] # removes all entries with "None" in them
