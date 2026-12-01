@@ -54,7 +54,7 @@ def satcon():
     plt.yticks(range(0, 95, 5))
 
     plt.figtext(
-        0.99, 0.01,
+        0.91, 0.01,
         f"As of: {exact_TS}",
         ha="right",
         va="bottom",
