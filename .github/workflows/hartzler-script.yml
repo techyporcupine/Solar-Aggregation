@@ -1,11 +1,11 @@
 name: Hartzler Data Polling
 
 on:
+  schedule:
+    - cron: '*/10 * * * *' # runs every 10 mins
   push:
     branches: [ "main" ]
   workflow_dispatch: # Allows you to run this workflow manually from the Actions tab
-  schedule:
-    - cron: '*/10 * * * *' # runs every 10 mins
 
 permissions:
   contents: write # allow it to write data back to repo
