@@ -12,7 +12,6 @@ This repository holds the main parts of a system to pull data from the 100kW Sat
 
 ## Requirements:
 
-- Install `pandas`
 - Install `requests`
 
 
