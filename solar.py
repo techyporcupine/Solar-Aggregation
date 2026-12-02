@@ -32,7 +32,7 @@ def satcon():
         print(f"Error grabbing Hartzler data: {e}")
         return
 
-    print(response())
+    print(response.json())
 
     satconInverterACData = response.json()['series'][1] # select the first list under 'series'
     satconInverterACOutput = satconInverterACData['dataBinned']
