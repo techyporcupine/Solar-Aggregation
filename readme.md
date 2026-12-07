@@ -22,6 +22,7 @@ This repository holds the main parts of a system to pull data from the 100kW Sat
 - Use Github Actions
 - Build a Google Apps Script
 - Update elements of a Google Slide automatically
+- Examples from documentation (matplotlib, etc...) and AI Overview + Stack Overflow were used throughout the project
 
 
 <br>
