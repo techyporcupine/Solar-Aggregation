@@ -15,7 +15,6 @@ This repository holds the main parts of a system to pull data from the 100kW Sat
 - Install anything in requirements.txt
 
 ## What I learned:
-What I learned:
 - How to poll an API
 - Use pandas to read and modify CSVs (not used in final code)
 - Make data plots with matplotlib
