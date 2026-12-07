@@ -14,6 +14,19 @@ This repository holds the main parts of a system to pull data from the 100kW Sat
 
 - Install anything in requirements.txt
 
+## What I learned:
+What I learned:
+- How to poll an API
+- Use pandas to read and modify CSVs (not used in final code)
+- Make data plots with matplotlib
+- Manipulate and read lists
+- Use Github Actions
+- Build a Google Apps Script
+- Update elements of a Google Slide automatically
+
+
+<br>
+
 # Original Objective: A Magical Program to Aggregate Solar Data at EMU
 
 Pulls data from the Satcon 100kW inverter at Sadie-Hartzler Library using POST requests to the API I found while monitoring network requests. This gets the same data visible in the public graphs, down to 5 minutes.
